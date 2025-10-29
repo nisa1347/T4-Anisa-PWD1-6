@@ -1,0 +1,98 @@
+:root{
+    --btn-size: 52px;
+    --btn-bg: #cc13bd;
+    --btn-fg: #f4f1f8;
+    --btn-opacity: 0.6;
+}
+
+.p1 {
+  text-align: center;
+  color: #68084b;              
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+  letter-spacing: 1px;
+}
+
+*{box-sizing: border-box;}
+body{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin: 0;
+    line-height: 1.5;
+    color: #4d1645;
+}
+
+body {
+  background-color: #bf9be6; 
+  font-family: Arial, sans-serif;
+}
+
+header{
+    padding: 24px;
+    background: linear-gradient(90deg, #d18ce5, #6b154f);
+    border-bottom: 1px solid #db1a84;
+}
+
+main.content{
+    padding: 24px;
+    min-height: 3200px;
+}
+
+.to-top{
+    position: fixed;
+    right: 20px;
+    bottom: 24px;
+    width: var(--btn-size);
+    height: var(--btn-size);
+    border-radius: 50%;
+    border: none;
+    background: var(--btn-bg);
+    color: var(--btn-fg);
+    font-size: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+    pointer-events: none;
+    transition: opacity. 25s  ease, transform.25s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0,12);
+}
+
+.to-top.show{
+    opacity: var(--btn-opacity);
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+.to-top.show:hover,
+.to-top:focus{
+    opacity: 1 !important;
+    outline: none;
+    box-shadow: 0 10px 22px rgba(67, 69, 204, 0.18);
+}
+
+.cover {
+  display: block;
+  margin: 40px auto;
+  width: 350px;       
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+section{ max-width: 800px; margin: bottom 18px; }
+.filler pre{ max-width: 800px; color: #360b2d;}
+
+pre {
+  background: linear-gradient(180deg, #c0b5e4, #eff1f3);
+  border-left: 5px solid #9370db;
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  margin: 20px auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
